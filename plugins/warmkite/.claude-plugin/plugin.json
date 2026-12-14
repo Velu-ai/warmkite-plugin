@@ -1,0 +1,8 @@
+{
+  "name": "warmkite",
+  "version": "1.0.0",
+  "description": "Finds people showing buying signals on LinkedIn and runs Warmkite outreach for them. Bundles the Warmkite skill and the Warmkite MCP server.",
+  "author": { "name": "Warmkite" },
+  "homepage": "https://warmkite.com",
+  "keywords": ["linkedin", "outreach", "leads", "sales"]
+}

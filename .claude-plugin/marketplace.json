@@ -1,0 +1,12 @@
+{
+  "name": "warmkite",
+  "description": "Warmkite: warm LinkedIn leads from buying signals, and outreach to them.",
+  "owner": { "name": "Warmkite" },
+  "plugins": [
+    {
+      "name": "warmkite",
+      "source": "./plugins/warmkite",
+      "description": "Finds people showing buying signals on LinkedIn and runs Warmkite outreach for them. Bundles the Warmkite skill and the Warmkite MCP server."
+    }
+  ]
+}
