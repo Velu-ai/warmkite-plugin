@@ -8,7 +8,7 @@ writing the outreach) and the Warmkite MCP server (`https://api.warmkite.com/mcp
 Claude Code:
 
 ```
-/plugin marketplace add aravindc26/warmkite-plugin
+/plugin marketplace add velu-ai/warmkite-plugin
 /plugin install warmkite@warmkite
 ```
 
